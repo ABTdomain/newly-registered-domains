@@ -40,8 +40,8 @@ Pick the interface that fits your workflow:
 Start with **Keyword** (a term across all TLDs or one), **Browse by TLD** (one TLD, no keyword needed) or **Browse all** (the full stream, newest first), then narrow down with **11 filters** and export the results.
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=UU57h6c2e78"><img src="https://img.youtube.com/vi/UU57h6c2e78/maxresdefault.jpg" alt="Video: How to search newly registered domains from the last 60 days" width="640"></a><br>
-<a href="https://www.youtube.com/watch?v=UU57h6c2e78">▶ Watch on YouTube: How to Search Newly Registered Domains (Last 60 Days)</a>
+<a href="https://www.youtube.com/watch?v=p0Hz0YvlIGs"><img src="https://img.youtube.com/vi/p0Hz0YvlIGs/maxresdefault.jpg" alt="Video: How to find newly registered domains with keyword search and filters" width="640"></a><br>
+<a href="https://www.youtube.com/watch?v=p0Hz0YvlIGs">▶ Watch on YouTube: How to Find Newly Registered Domains: Keyword Search and Filters</a>
 </p>
 
 | Dimension | Filters |
