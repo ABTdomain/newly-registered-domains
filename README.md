@@ -68,7 +68,7 @@ Download typically **200,000 to 350,000 newly registered domains every day** acr
 
 ### [MCP server](https://domainkits.com/mcp?utm_source=github&utm_medium=hub_repo&utm_content=section_mcp)
 
-Lets AI analyze NRDs with [ABTdomain/domainkits-mcp](https://github.com/ABTdomain/domainkits-mcp): Claude, ChatGPT, Gemini, Cursor and other MCP clients query the same 15-minute NRD data as web search, with the same filters, then dig deeper in the same conversation.
+Lets AI analyze NRDs with [domainkits/domainkits-mcp](https://github.com/domainkits/domainkits-mcp): Claude, ChatGPT, Gemini, Cursor and other MCP clients query the same 15-minute NRD data as web search, with the same filters, then dig deeper in the same conversation.
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=_9kJQAIkxlI"><img src="https://img.youtube.com/vi/_9kJQAIkxlI/maxresdefault.jpg" alt="Video: How to investigate newly registered domains with AI using the DomainKits MCP server" width="640"></a><br>
@@ -78,10 +78,10 @@ Lets AI analyze NRDs with [ABTdomain/domainkits-mcp](https://github.com/ABTdomai
 - **Trace the source**: nameservers, hosting network and registrar behind each NRD, plus other domains on the same nameservers
 - **Analyze the website**: live business, parked page, for-sale landing or redirect, with its backlink profile
 - **Map the footprint**: the same name across TLDs, and typosquat variants around a brand
-- **Automate the workflow**: build these steps into your own skills, or try [ABTdomain/domainkits-skills](https://github.com/ABTdomain/domainkits-skills)
-- **Run an agent**: [ABTdomain/domainkits-nrd-agent](https://github.com/ABTdomain/domainkits-nrd-agent) finds new sites on newly registered domains and keeps watching them
+- **Automate the workflow**: build these steps into your own skills, or try [domainkits/domainkits-skills](https://github.com/domainkits/domainkits-skills)
+- **Run an agent**: [domainkits/domainkits-nrd-agent](https://github.com/domainkits/domainkits-nrd-agent) finds new sites on newly registered domains and keeps watching them
 
-### [CLI](https://github.com/ABTdomain/domainkits-cli)
+### [CLI](https://github.com/domainkits/domainkits-cli)
 
 Uses the DomainKits API from the command line: `dk` is one binary with no dependencies, takes `key=value` parameters, prints the API response as returned, and returns exit codes that AI agents and scripts can branch on (`0` success, `1` API error, `2` usage or network error).
 
@@ -96,7 +96,7 @@ dk download tld=com type=domains_only      # pull the free daily NRD list
 dk search nrds query=ai tld=com limit=20   # query the 15-minute NRD stream
 ```
 
-- **Install**: [ABTdomain/domainkits-cli](https://github.com/ABTdomain/domainkits-cli), or `go install github.com/ABTdomain/domainkits-cli/cmd/dk@latest`
+- **Install**: [domainkits/domainkits-cli](https://github.com/domainkits/domainkits-cli), or `go install github.com/domainkits/domainkits-cli/cmd/dk@latest`
 - **Orchestrate your own AI workflow**: pick the commands you need and chain them together
 
 ### [API](https://domainkits.com/dev/api-docs?utm_source=github&utm_medium=hub_repo&utm_content=section_api)
@@ -108,11 +108,11 @@ Integrates NRD data into your workflows: call NRD search, the daily list downloa
 <a href="https://www.youtube.com/watch?v=8bXfKV5-eGw">▶ Watch on YouTube: How to Get a Newly Registered Domains Feed with an API</a>
 </p>
 
-- **Python SDK**: [ABTdomain/domainkits-sdk-py](https://github.com/ABTdomain/domainkits-sdk-py)
-- **Go SDK**: [ABTdomain/domainkits-sdk-go](https://github.com/ABTdomain/domainkits-sdk-go)
-- **TypeScript SDK**: [ABTdomain/domainkits-sdk-js](https://github.com/ABTdomain/domainkits-sdk-js)
-- **n8n node**: [ABTdomain/domainkits-n8n](https://github.com/ABTdomain/domainkits-n8n), with a ready-made template for [daily keyword-based domain registration alerts via email](https://n8n.io/workflows/17578-send-daily-keyword-based-domain-registration-alerts-with-domainkits-via-email/)
-- **Node-RED nodes**: [ABTdomain/node-red-contrib-domainkits](https://github.com/ABTdomain/node-red-contrib-domainkits)
+- **Python SDK**: [domainkits/domainkits-sdk-py](https://github.com/domainkits/domainkits-sdk-py)
+- **Go SDK**: [domainkits/domainkits-sdk-go](https://github.com/domainkits/domainkits-sdk-go)
+- **TypeScript SDK**: [domainkits/domainkits-sdk-js](https://github.com/domainkits/domainkits-sdk-js)
+- **n8n node**: [domainkits/domainkits-n8n](https://github.com/domainkits/domainkits-n8n), with a ready-made template for [daily keyword-based domain registration alerts via email](https://n8n.io/workflows/17578-send-daily-keyword-based-domain-registration-alerts-with-domainkits-via-email/)
+- **Node-RED nodes**: [domainkits/node-red-contrib-domainkits](https://github.com/domainkits/node-red-contrib-domainkits)
 
 ## Sample data
 
@@ -120,7 +120,7 @@ Integrates NRD data into your workflows: call NRD search, the daily list downloa
 
 ## Related
 
-- [ABTdomain/expired-domains](https://github.com/ABTdomain/expired-domains): expired domains tracked from grace period to pending delete across 1,100+ gTLDs
+- [domainkits/expired-domains](https://github.com/domainkits/expired-domains): expired domains tracked from grace period to pending delete across 1,100+ gTLDs
 
 ## Contact us
 
